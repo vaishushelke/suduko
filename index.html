@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudoku Mini Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Sudoku Mini Project</h1>
+      <div class="pill">Levels: Easy (3×3), Simple (4×4), Hard (6×6), Difficult (9×9)</div>
+    </header>
+
+    <div class="controls">
+      <div class="group" style="grid-column: span 2;">
+        <label for="level">Level</label>
+        <select id="level">
+          <option value="3">Easy — 3×3</option>
+          <option value="4">Simple — 4×4</option>
+          <option value="6">Hard — 6×6</option>
+          <option value="9" selected>Difficult — 9×9</option>
+        </select>
+      </div>
+      <div class="group">
+        <button id="newGame" class="primary">New Game</button>
+      </div>
+      <div class="group">
+        <button id="check">Check</button>
+      </div>
+      <div class="group">
+        <button id="hint">Hint</button>
+      </div>
+      <div class="group">
+        <button id="solve" class="warning">Solve</button>
+      </div>
+    </div>
+
+    <div class="board-area">
+      <div class="card">
+        <div id="board"></div>
+        <div class="footer">Click a cell and type 1–9 (up to the board size). Backspace clears. Mobile: tap then use keypad.</div>
+      </div>
+      <div class="side">
+        <div class="card stat"><span>Timer</span><span class="timer" id="timer">00:00</span></div>
+        <div class="card">
+          <div class="legend">
+            <span>Prefilled</span>
+            <span>Same number</span>
+            <span>Related row/col/box</span>
+            <span>Conflict</span>
+            <span>Correct</span>
+            <span>—</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">How it works</h3>
+          <ol style="margin:0; padding-left: 18px; color: var(--muted); line-height: 1.6;">
+            <li>Select level to change board size.</li>
+            <li>Press <b>New Game</b> to generate a puzzle.</li>
+            <li>Fill all empty cells with valid numbers.</li>
+            <li>Use <b>Check</b> to highlight mistakes without solving.</li>
+            <li>Use <b>Hint</b> to reveal one correct cell.</li>
+            <li>Use <b>Solve</b> to auto-complete the puzzle.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+   <script src="script.js"></script>
+</body>
+
+</html>
